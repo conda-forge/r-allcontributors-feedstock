@@ -3,7 +3,7 @@
 
 package:
   name: r-allcontributors
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b6c6a1b2bea225f3cb66e7184fc6a256f3b1ad297595141ce0bc9cc493ae0b9d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
